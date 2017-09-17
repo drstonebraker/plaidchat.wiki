@@ -4,4 +4,6 @@ Welcome to the plaid-chat wiki!
 
 [plaidchat Heroku]() (this link doesn't work yet)
 
-+[MVP list](mvp-list)
++ [MVP list](mvp-list)
++ [Schema](schema)
++ [Routes](routes)
