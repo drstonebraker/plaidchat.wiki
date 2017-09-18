@@ -33,18 +33,18 @@ All restful routes
 + /api/teams/:teamId/, #show, GET
 + /api/teams/:teamId/, #create, POST
 + /api/teams/:teamId/, #update, PATCH/PUT, ?
-+ /api/teams/:teamId/, #destroy, DELETE
++ /api/teams/:teamId/, #destroy, DELETE, ?
 
 ### channels
-+ /api/channels/, #index, GET, ?
++ /api/channels/, #index, GET, X(teams#show)
 + /api/channels/:channelId/, #show, GET
 + /api/channels/:channelId/, #create, POST
-+ /api/channels/:channelId/, #update, PATCH/PUT
-+ /api/channels/:channelId/, #destroy, DELETE
++ /api/channels/:channelId/, #update, PATCH/PUT, ?
++ /api/channels/:channelId/, #destroy, DELETE, ?
 
 ### messages
-+ /api/messages/, #index, GET, ?
-+ /api/messages/:messageId/, #show, GET
++ /api/messages/, #index, GET, X(channel#show)
++ /api/messages/:messageId/, #show, GET, ?
 + /api/messages/:messageId/, #create, POST
 + /api/messages/:messageId/, #update, PATCH/PUT
 + /api/messages/:messageId/, #destroy, DELETE
