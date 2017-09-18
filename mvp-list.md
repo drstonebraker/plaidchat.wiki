@@ -1,5 +1,7 @@
 # MVP List
 
+## New account creation, login
+
 ## Live chat
 #### Adequate styling
 #### Smooth, bug-free navigation
@@ -20,7 +22,7 @@
 #### Smooth, bug-free navigation
 #### Adequate and appropriate seeds to demonstrate the feature
 
-## New account creation, login, and guest/demo login
+## guest/demo login
 
 ## A production README
 (NB: check out [the sample production README](https://github.com/appacademy/curriculum/blob/master/full-stack-project/project/production-readme.md) -- you'll write this later)
