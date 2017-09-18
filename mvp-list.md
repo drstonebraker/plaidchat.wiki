@@ -1,7 +1,5 @@
 # MVP List
 
-## New account creation, login
-
 ## Live chat
 #### Adequate styling
 #### Smooth, bug-free navigation
@@ -22,12 +20,16 @@
 #### Smooth, bug-free navigation
 #### Adequate and appropriate seeds to demonstrate the feature
 
-## guest/demo login
+## New account creation, login, guest/demo login
 
 ## A production README
 (NB: check out [the sample production README](https://github.com/appacademy/curriculum/blob/master/full-stack-project/project/production-readme.md) -- you'll write this later)
 
 ## Hosting on Heroku
+
+## Bonus: chatbots
+
+## Bonus: magic link for inviting to demo chat
 
 ## Bonus: Search Messages
 #### Adequate styling
@@ -35,6 +37,9 @@
 #### Adequate and appropriate seeds to demonstrate the feature
 
 ## Bonus: Notifications
+#### Change page title and favicon
 #### Adequate styling
 #### Smooth, bug-free navigation
 #### Adequate and appropriate seeds to demonstrate the feature
+
+## Bonus: auto DM from me
