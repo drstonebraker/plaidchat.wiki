@@ -8,41 +8,41 @@ edit
 update
 destroy
 -->
-All restful routes
-'X' = independent route not needed
-'?' = bonus
-*bold* = required
+# All restful routes
++ 'X' = independent route not needed
++ '?' = bonus
++ **bold** = required
 
-# Backend
+## Backend
 
-## Static
+### Static
 
 + root
 
-## Api
+### Api
 
-### users
+#### users
 + ~~/api/users/, #index, GET, X~~
 + /api/users/:userId/, #show, GET, ?
 + **/api/users/:userId/, #create, POST**
 + /api/users/:userId/, #update, PATCH/PUT, ?
 + /api/users/:userId/, #destroy, DELETE, ?
 
-### teams
+#### teams
 + /api/teams/, #index, GET, ?
 + **/api/teams/:teamId/, #show, GET**
 + **/api/teams/:teamId/, #create, POST**
 + /api/teams/:teamId/, #update, PATCH/PUT, ?
 + /api/teams/:teamId/, #destroy, DELETE, ?
 
-### channels
+#### channels
 + **/api/channels/, #index, GET, X(teams#show)**
 + **/api/channels/:channelId/, #show, GET**
 + **/api/channels/:channelId/, #create, POST**
 + /api/channels/:channelId/, #update, PATCH/PUT, ?
 + /api/channels/:channelId/, #destroy, DELETE, ?
 
-### messages
+#### messages
 + **/api/messages/, #index, GET, X(channel#show)**
 + /api/messages/:messageId/, #show, GET, ?
 + **/api/messages/:messageId/, #create, POST**
@@ -50,27 +50,27 @@ All restful routes
 + **/api/messages/:messageId/, #destroy, DELETE**
 
 
-# Frontend
+## Frontend
 
-### users
+#### users
 + /:teamId/users/, #index, ?
 + /:teamId/users/:userId/, #show, ?
 + **/:teamId/users/new/, #new**
 + /:teamId/users/:userId/edit/, #edit, ?
 
-### teams
+#### teams
 + **/teams/, #index, X(channel#show)**
 + **/:teamId/, #show**
 + **/new/, #new**
 + /:teamId/edit/, #edit, ?
 
-### channels
+#### channels
 + **/:teamId/channels/, #index, X(channel#show)**
 + **/:teamId/:channelId/, #show**
 + **/:teamId/channels/new/, #new, X(channel#show modal)**
 + /:teamId/channels/:channelId/edit/, #edit, ?
 
-### messages
+#### messages
 + **/:teamId/:channelId/messages, #index, X(channel#show)**
 + /:teamId/:channelId/:messageId/, #show, ?
 + **/:teamId/:channelId/messages/new/, #new, X(channel#show)**
