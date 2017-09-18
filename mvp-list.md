@@ -44,6 +44,8 @@
 #### Smooth, bug-free navigation
 #### Adequate and appropriate seeds to demonstrate the feature
 
+## Bonus: change photo
+
 ## Bonus: auto DM from me
 
 ## Bonus: emojis
