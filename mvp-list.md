@@ -29,6 +29,8 @@
 
 ## Bonus: chatbots
 
+## Bonus: status
+
 ## Bonus: magic link for inviting to demo chat
 
 ## Bonus: Search Messages
@@ -43,3 +45,9 @@
 #### Adequate and appropriate seeds to demonstrate the feature
 
 ## Bonus: auto DM from me
+
+## Bonus: emojis
+
+## Bonus: giphy
+
+## Bonus: formatting
