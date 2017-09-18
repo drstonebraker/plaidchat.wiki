@@ -66,7 +66,7 @@ destroy
 
 #### channels
 + **/:teamId/channels/, #index, X(channel#show)**
-+ **/:teamId/:channelId/, #show**
++ **/chat/:teamId/:channelId/, #show**
 + **/:teamId/channels/new/, #new, X(channel#show modal)**
 + /:teamId/channels/:channelId/edit/, #edit, ?
 
