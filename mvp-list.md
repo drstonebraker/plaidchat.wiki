@@ -1,57 +1,61 @@
 # MVP List
 
-## Live chat
-#### Adequate styling
-#### Smooth, bug-free navigation
-#### Adequate and appropriate seeds to demonstrate the feature
+### Live chat
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
-## Channels
-#### Adequate styling
-#### Smooth, bug-free navigation
-#### Adequate and appropriate seeds to demonstrate the feature
+### Channels
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
-## Direct Message
-#### Adequate styling
-#### Smooth, bug-free navigation
-#### Adequate and appropriate seeds to demonstrate the feature
+### Direct Message
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
-## Teams or multi-person DM
-#### Adequate styling
-#### Smooth, bug-free navigation
-#### Adequate and appropriate seeds to demonstrate the feature
+### Teams or multi-person DM
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
-## New account creation, login, guest/demo login
+### New account creation, login, guest/demo login
 
-## A production README
+### A production README
 (NB: check out [the sample production README](https://github.com/appacademy/curriculum/blob/master/full-stack-project/project/production-readme.md) -- you'll write this later)
 
-## Hosting on Heroku
+### Hosting on Heroku
 
-## Bonus: chatbots
+## Bonuses
 
-## Bonus: tagging a user
+### Bonus: inviting a user
 
-## Bonus: status
+### Bonus: chatbots
 
-## Bonus: magic link for inviting to demo chat
+### Bonus: tagging a user
 
-## Bonus: Search Messages
-#### Adequate styling
-#### Smooth, bug-free navigation
-#### Adequate and appropriate seeds to demonstrate the feature
+### Bonus: status
 
-## Bonus: Notifications
-#### Change page title and favicon
-#### Adequate styling
-#### Smooth, bug-free navigation
-#### Adequate and appropriate seeds to demonstrate the feature
+### Bonus: magic link for inviting to demo chat
 
-## Bonus: change photo
+### Bonus: Search Messages
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
-## Bonus: auto DM from me
+### Bonus: Notifications
++ Change page title and favicon
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
-## Bonus: emojis
+### Bonus: change photo
 
-## Bonus: giphy
+### Bonus: auto DM from me
 
-## Bonus: formatting
+### Bonus: emojis
+
+### Bonus: giphy
+
+### Bonus: formatting
