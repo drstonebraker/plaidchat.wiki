@@ -55,7 +55,7 @@ destroy
 #### users
 + /:teamId/users/, #index, ?
 + /:teamId/users/:userId/, #show, ?
-+ **/:teamId/users/new/, #new**
++ **/:teamId/signup/, #new**
 + /:teamId/users/:userId/edit/, #edit, ?
 
 #### teams
