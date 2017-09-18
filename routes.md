@@ -60,7 +60,7 @@ destroy
 
 #### teams
 + **/teams/, #index, X(channel#show)**
-+ **/:teamId/, #show, X(channel#show)**
++ **/:teamId/, #show, X(default channel#show)**
 + **/new/, #new**
 + /:teamId/edit/, #edit, ?
 
