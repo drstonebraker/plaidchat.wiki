@@ -29,7 +29,7 @@
 
 ## Bonus: chatbots
 
-## tagging a user
+## Bonus: tagging a user
 
 ## Bonus: status
 
