@@ -2,6 +2,8 @@
 + password_digest
 + session_token
 + username
++ fname
++ lname
 + avatar
 
 #### Teams
