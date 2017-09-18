@@ -47,8 +47,8 @@ All restful routes
 + /api/messages/:messageId/, #show, GET, ?
 + **/api/messages/:messageId/, #create, POST**
 + **/api/messages/:messageId/, #update, PATCH/PUT**
-+ **/api/messages/:messageId/, #destroy, DELETE
-**
++ **/api/messages/:messageId/, #destroy, DELETE**
+
 
 # Frontend
 
