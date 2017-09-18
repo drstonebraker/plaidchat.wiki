@@ -5,7 +5,7 @@
   + teams
     + (all db fields)
     + channel_ids[] (order by name)
-    + defaul_channel_id
+    + default_channel_id
   + channels
     + (all db fields)
     + message_ids[] (order by created_at)

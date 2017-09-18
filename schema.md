@@ -1,28 +1,54 @@
 #### Users
 + password_digest
+  + null: false
+  + index (scope: username)
 + session_token
+  + null: false
+  + index
+  + unique
 + username
-+ fname
-+ lname
-+ avatar
+  + null: false
+  + index
+  + unique
++ avatar_url
+  + null: false
 
 #### Teams
 + name
+  + null: false
+  + unique
 
 #### Channels
 + name
-+ type (channel or direct_message)
-+ team_id
+  + unique (scope: team_id)
++ is_direct_message:boolean
++ team_id:integer
+  + index
 
 #### Messages
-+ author_id
-+ channel_id
-+ body
++ author_id:integer
+  + null: false
+  + index
++ channel_id:integer
+  + null: false
+  + index
++ body:text
+  + null: false
 
 #### TeamMemberships
-+ team_id
-+ user_id
++ team_id:integer
+  + null: false
+  + index
++ user_id:integer
+  + null: false
+  + index
+  + unique (scope: team_id)
 
 #### ChannelMemberships
-+ channel_id
-+ user_id
++ channel_id:integer
+  + null: false
+  + index
++ user_id:integer
+  + null: false
+  + index
+  + unique (scope: team_id)
