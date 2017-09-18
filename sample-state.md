@@ -1,1 +1,28 @@
-sample
++ entities
+  + users
+    + (all db fields)
+    + team_ids[] (order by name)
+  + teams
+    + (all db fields)
+    + channel_ids[] (order by name)
+  + channels
+    + (all db fields)
+    + message_ids[] (order by created_at)
+  + messages
+    + (all db fields)
+    + created_at
+    + updated_at
+
+
++ session
+  + currentUser
+    + id
+    + username
+    + team_ids[]
+
+
++ ui (?? I don't understand what this slice is for)
+
+
++ errors
+  + session
