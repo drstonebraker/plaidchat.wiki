@@ -11,17 +11,22 @@
     + UserForm // Login
   + AuthRoute
   + ProtectedRoute
-    + TeamView*
+    + TeamViewContainer
+      + TeamView*
 
 
 + \*TeamView
-  + TeamHeader
-    + NewTeamModal
-  + TeamChannelIndex
-    + NewChannelModal
+  + TeamHeaderContainer
+    + TeamHeader
+      + NewTeamModal
+  + TeamChannelIndexContainer
+    + TeamChannelIndex
+      + NewChannelModal
   + ChannelView
-    + ChannelHeader
-    + ChannelMessageIndex
-      + MessageIndexItem
-        + MessageBody
+    + ChannelHeaderContainer
+      + ChannelHeader
+    + ChannelMessageIndexContainer
+      + ChannelMessageIndex
+        + MessageIndexItem
+          + MessageBody
     + NewMessageForm
