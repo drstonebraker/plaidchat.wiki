@@ -23,40 +23,43 @@ destroy
 
 #### users
 + ~~/api/users/, #index, GET, X~~
-+ /api/users/:userId/, #show, GET, ?
-+ **/api/users/:userId/, #create, POST**
-+ /api/users/:userId/, #update, PATCH/PUT, ?
-+ /api/users/:userId/, #destroy, DELETE, ?
++ /api/users/:user_id/, #show, GET, ?
++ **/api/users/:user_id/, #create, POST**
++ /api/users/:user_id/, #update, PATCH/PUT, ?
++ /api/users/:user_id/, #destroy, DELETE, ?
 
 #### teams
 + /api/teams/, #index, GET, ?
-+ **/api/teams/:teamId/, #show, GET**
-+ **/api/teams/:teamId/, #create, POST**
-+ /api/teams/:teamId/, #update, PATCH/PUT, ?
-+ /api/teams/:teamId/, #destroy, DELETE, ?
++ **/api/teams/:team_id/, #show, GET**
++ **/api/teams/:team_id/, #create, POST**
++ /api/teams/:team_id/, #update, PATCH/PUT, ?
++ /api/teams/:team_id/, #destroy, DELETE, ?
 
 #### channels
-+ **/api/channels/, #index, GET, X(teams#show)**
-+ **/api/channels/:channelId/, #show, GET**
-+ **/api/channels/:channelId/, #create, POST**
-+ /api/channels/:channelId/, #update, PATCH/PUT, ?
-+ /api/channels/:channelId/, #destroy, DELETE, ?
++ **/api/:team_id/channels/, #index, GET, X(teams#show)**
++ **/api/channels/:channel_id/, #show, GET**
++ **/api/channels/:channel_id/, #create, POST**
++ /api/channels/:channel_id/, #update, PATCH/PUT, ?
++ /api/channels/:channel_id/, #destroy, DELETE, ?
 
 #### messages
-+ **/api/messages/, #index, GET, X(channel#show)**
-+ /api/messages/:messageId/, #show, GET, ?
-+ **/api/messages/:messageId/, #create, POST**
-+ **/api/messages/:messageId/, #update, PATCH/PUT**
-+ **/api/messages/:messageId/, #destroy, DELETE**
++ **/api/:channel_id/messages/, #index, GET, X(channel#show)**
++ /api/messages/:message_id/, #show, GET, ?
++ **/api/messages/:message_id/, #create, POST**
++ **/api/messages/:message_id/, #update, PATCH/PUT**
++ **/api/messages/:message_id/, #destroy, DELETE**
 
 
 ## Frontend
 
 #### users
-+ /:teamId/users/, #index, ?
-+ /:teamId/users/:userId/, #show, ?
-+ **/:teamId/signup/, #new**
-+ /:teamId/users/:userId/edit/, #edit, ?
++ /users/, #index, ?
++ /users/:userId/, #show, ?
++ **/signup/, #new**
++ /users/:userId/edit/, #edit, ?
+
+#### session
++ **/login/, #new**
 
 #### teams
 + **/teams/, #index, X(channel#show)**
