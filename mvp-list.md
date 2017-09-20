@@ -58,4 +58,6 @@
 
 ### Bonus: giphy
 
-### Bonus: formatting
+### Bonus: formatting messages
+
+### Bonus: 404 not found page
