@@ -78,3 +78,6 @@ destroy
 + /:teamId/:channelId/:messageId/, #show, ?
 + **/:teamId/:channelId/messages/new/, #new, X(channel#show)**
 + **/:teamId/:channelId/messages/:messageId/edit/, #edit, X(channel#show)**
+
+#### 404
++ **/404, #show, ?**
