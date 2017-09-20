@@ -12,9 +12,15 @@
   + unique
 + avatar_url
   + null: false
++ default_team_id
+  + null: false
+  + unique
 
 #### Teams
 + name
+  + null: false
+  + unique
++ default_channel_id
   + null: false
   + unique
 
