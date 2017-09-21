@@ -45,7 +45,7 @@
   + unique (scope: team_id)
 + is_default:boolean
   + null: false
-  + index
+  + index (scope: user_id)
 
 #### ChannelMemberships
 + channel_id:integer
