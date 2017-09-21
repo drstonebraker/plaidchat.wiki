@@ -24,9 +24,6 @@
 + is_direct_message:boolean
 + team_id:integer
   + index
-+ is_default:boolean
-  + null: false
-  + index
 
 #### Messages
 + author_id:integer
@@ -58,3 +55,7 @@
   + null: false
   + index
   + unique (scope: team_id)
++ is_default:boolean
+  + null: false
+  + index
+
