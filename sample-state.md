@@ -31,9 +31,11 @@
 
   },
   errors: {
-    session: [
-
-    ]
+    session: {
+        username: [],
+        password: [],
+        errors: []
+      }
   }
 }
 ```
