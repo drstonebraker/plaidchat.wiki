@@ -12,22 +12,20 @@
   + unique
 + avatar_url
   + null: false
-+ default_team_id
-  + null: false
-  + unique
 
 #### Teams
 + name
   + null: false
   + unique
-+ default_channel_id
-  + null: false
 
 #### Channels
 + name
   + unique (scope: team_id)
 + is_direct_message:boolean
 + team_id:integer
+  + index
++ is_default:boolean
+  + null: false
   + index
 
 #### Messages
@@ -48,6 +46,9 @@
   + null: false
   + index
   + unique (scope: team_id)
++ is_default:boolean
+  + null: false
+  + index
 
 #### ChannelMemberships
 + channel_id:integer
