@@ -46,6 +46,7 @@
 + is_default:boolean
   + null: false
   + index (scope: user_id)
+  + default: true
 
 #### ChannelMemberships
 + channel_id:integer
@@ -58,4 +59,5 @@
 + is_default:boolean
   + null: false
   + index
+  + default: true
 
