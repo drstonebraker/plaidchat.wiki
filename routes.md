@@ -31,9 +31,12 @@ destroy
 #### teams
 + /api/teams/, #index, GET, ?
 + **/api/teams/:team_id/, #show, GET**
-+ **/api/teams/:team_id/, #create, POST**
++ **/api/teams/, #create, POST**
 + /api/teams/:team_id/, #update, PATCH/PUT, ?
 + /api/teams/:team_id/, #destroy, DELETE, ?
+
+#### team memberships
++ **/api/team/:team_id/team_memberships/, #create, POST**
 
 #### channels
 + **/api/:team_id/channels/, #index, GET, X(teams#show)**
