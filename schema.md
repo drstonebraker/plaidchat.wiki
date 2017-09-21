@@ -12,6 +12,8 @@
   + unique
 + avatar_url
   + null: false
++ default_team_id
+  + null: false
 
 #### Teams
 + name
@@ -43,10 +45,8 @@
   + null: false
   + index
   + unique (scope: team_id)
-+ is_default:boolean
++ default_channel_id
   + null: false
-  + index (scope: user_id)
-  + default: true
 
 #### ChannelMemberships
 + channel_id:integer
@@ -56,8 +56,3 @@
   + null: false
   + index
   + unique (scope: team_id)
-+ is_default:boolean
-  + null: false
-  + index
-  + default: true
-
