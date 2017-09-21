@@ -22,7 +22,6 @@
   + unique
 + default_channel_id
   + null: false
-  + unique
 
 #### Channels
 + name
