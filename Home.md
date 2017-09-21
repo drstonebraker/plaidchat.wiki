@@ -2,7 +2,7 @@ Welcome to the plaid-chat wiki!
 
 # plaidchat proposal
 
-[plaidchat Live Heroku link]() (this link doesn't work yet)
+[plaidchat Live Heroku link](https://plaidchat.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
