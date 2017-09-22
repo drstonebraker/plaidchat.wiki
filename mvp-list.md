@@ -31,13 +31,13 @@
 
 ### Bonus: inviting a user
 
+### Bonus: magic link for inviting to demo chat
+
 ### Bonus: chatbots
 
+### Bonus: status (offline, online, away, do_not_disturb)
+
 ### Bonus: tagging a user
-
-### Bonus: status
-
-### Bonus: magic link for inviting to demo chat
 
 ### Bonus: Search Messages
 + Adequate styling
