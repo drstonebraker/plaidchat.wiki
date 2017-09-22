@@ -35,6 +35,8 @@
 
 ### Bonus: chatbots
 
+### Bonus: favicon
+
 ### Bonus: status (offline, online, away, do_not_disturb)
 
 ### Bonus: unread messages indicator
