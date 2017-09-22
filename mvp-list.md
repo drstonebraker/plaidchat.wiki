@@ -37,6 +37,8 @@
 
 ### Bonus: status (offline, online, away, do_not_disturb)
 
+### Bonus: unread messages indicator
+
 ### Bonus: tagging a user
 
 ### Bonus: Search Messages
