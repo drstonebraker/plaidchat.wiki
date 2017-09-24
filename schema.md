@@ -24,6 +24,7 @@
 + name
   + unique (scope: team_id)
 + is_direct_message:boolean
+  + default: false
 + team_id:integer
   + index
 
