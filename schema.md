@@ -23,10 +23,13 @@
 #### Channels
 + name
   + unique (scope: team_id)
+  + null: false
 + is_direct_message:boolean
   + default: false
+  + null: false
 + team_id:integer
   + index
+  + null: false
 
 #### Messages
 + author_id:integer
