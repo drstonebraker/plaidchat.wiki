@@ -59,4 +59,4 @@
 + user_id:integer
   + null: false
   + index
-  + unique (scope: team_id)
+  + unique (scope: channel_id)
